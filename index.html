@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Davit Goginashvili - Senior Backend Engineer & Technical Leader with 6+ years experience in Java, AWS, microservices architecture">
+    <meta name="keywords" content="Senior Java Engineer, Backend Developer, Technical Lead, Engineering Manager, AWS, Microservices">
+    <meta name="author" content="Davit Goginashvili">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Davit Goginashvili - Senior Backend Engineer">
+    <meta property="og:description" content="Senior Backend Engineer & Technical Leader specializing in Java, AWS, and microservices architecture">
+
+    <title>Davit Goginashvili | Senior Backend Engineer & Technical Leader</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Tailwind Config -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        dark: '#0f172a',
+                        'dark-secondary': '#1e293b',
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.6s ease-out',
+                        'fade-in': 'fadeIn 0.6s ease-out',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-white dark:bg-dark text-gray-900 dark:text-gray-100 transition-colors duration-300">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/80 dark:bg-dark/80 backdrop-blur-md z-50 border-b border-gray-200 dark:border-gray-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-xl font-bold text-primary">DG</a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#experience" class="nav-link">Experience</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#achievements" class="nav-link">Achievements</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+
+                <div class="flex items-center space-x-4">
+                    <!-- Dark Mode Toggle -->
+                    <button id="theme-toggle" class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                        <i class="fas fa-moon dark:hidden"></i>
+                        <i class="fas fa-sun hidden dark:inline"></i>
+                    </button>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-gray-200 dark:border-gray-800">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#about" class="mobile-nav-link">About</a>
+                <a href="#experience" class="mobile-nav-link">Experience</a>
+                <a href="#skills" class="mobile-nav-link">Skills</a>
+                <a href="#achievements" class="mobile-nav-link">Achievements</a>
+                <a href="#contact" class="mobile-nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="min-h-screen flex items-center justify-center pt-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto w-full">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-12">
+                <!-- Text Content -->
+                <div class="flex-1 text-center md:text-left animate-fade-in-up">
+                    <div class="mb-4">
+                        <span class="text-primary font-semibold text-lg">Hello, I'm</span>
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-4">
+                        Davit Goginashvili
+                    </h1>
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl text-gray-600 dark:text-gray-400 mb-6">
+                        Senior Backend Engineer & Technical Leader
+                    </h2>
+                    <p class="text-lg text-gray-600 dark:text-gray-400 mb-8 max-w-2xl">
+                        6+ years of experience building scalable Java-based systems for Fortune 500 companies.
+                        Passionate about driving architectural decisions, leading engineering teams, and delivering
+                        business-critical solutions.
+                    </p>
+                    <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+                        <a href="#contact" class="btn-primary">
+                            <i class="fas fa-envelope mr-2"></i>Get In Touch
+                        </a>
+                        <a href="assets/Davit_Goginashvili_CV.pdf" download class="btn-secondary">
+                            <i class="fas fa-download mr-2"></i>Download CV
+                        </a>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="flex gap-4 mt-8 justify-center md:justify-start">
+                        <a href="https://linkedin.com/in/yourprofile" target="_blank" class="social-icon" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/yourprofile" target="_blank" class="social-icon" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:your.email@example.com" class="social-icon" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Profile Image -->
+                <div class="flex-shrink-0 animate-fade-in">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-primary to-blue-600 rounded-full blur-2xl opacity-20 animate-pulse"></div>
+                        <img src="assets/images/profile.jpg" alt="Davit Goginashvili"
+                             class="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full object-cover border-4 border-primary shadow-2xl">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50 dark:bg-dark-secondary">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="section-title">About Me</h2>
+            <div class="space-y-6 text-lg text-gray-600 dark:text-gray-400">
+                <p>
+                    Senior Backend Engineer and Technical Leader with proven ability to drive architectural decisions,
+                    lead cross-functional engineering teams, and deliver business-critical solutions. My experience spans
+                    working with Fortune 500 companies and leading financial institutions, where I've consistently improved
+                    system performance by up to 85% while reducing operational costs.
+                </p>
+                <p>
+                    Strong background in mentoring engineers, conducting technical hiring, and establishing engineering best practices.
+                    Skilled at translating complex technical requirements into actionable roadmaps and aligning engineering initiatives
+                    with business objectives.
+                </p>
+                <p>
+                    Currently seeking Senior Java Engineer, Backend Engineering Lead, or Engineering Manager roles to leverage
+                    my technical expertise and leadership experience in building scalable, high-performance systems.
+                </p>
+            </div>
+
+            <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="stat-card">
+                    <div class="text-4xl font-bold text-primary mb-2">6+</div>
+                    <div class="text-gray-600 dark:text-gray-400">Years Experience</div>
+                </div>
+                <div class="stat-card">
+                    <div class="text-4xl font-bold text-primary mb-2">85%</div>
+                    <div class="text-gray-600 dark:text-gray-400">Performance Gain</div>
+                </div>
+                <div class="stat-card">
+                    <div class="text-4xl font-bold text-primary mb-2">50+</div>
+                    <div class="text-gray-600 dark:text-gray-400">Projects Delivered</div>
+                </div>
+                <div class="stat-card">
+                    <div class="text-4xl font-bold text-primary mb-2">4</div>
+                    <div class="text-gray-600 dark:text-gray-400">Engineers Mentored</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="section-title">Professional Experience</h2>
+
+            <!-- Timeline -->
+            <div class="relative space-y-12">
+                <!-- Timeline Line -->
+                <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 h-full w-0.5 bg-gradient-to-b from-primary to-transparent"></div>
+
+                <!-- Experience Item 1 -->
+                <div class="experience-item md:ml-0" data-aos="fade-up">
+                    <div class="md:flex gap-8">
+                        <div class="md:w-1/2 md:text-right md:pr-8">
+                            <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-2">Expert Analyst Developer (Java)</h3>
+                            <p class="text-primary font-semibold mb-2">Bank of Georgia</p>
+                            <p class="text-gray-600 dark:text-gray-400 mb-4">March 2025 - Present</p>
+                        </div>
+                        <div class="timeline-dot"></div>
+                        <div class="md:w-1/2 md:pl-8">
+                            <ul class="space-y-2 text-gray-600 dark:text-gray-400">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>Led development of mobile payment platform serving 100K+ users with 99.9% uptime</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>Established code quality framework, reducing production defects by 45%</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>Took ownership of 5 microservices, reducing API latency by 40%</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Item 2 -->
+                <div class="experience-item md:ml-0" data-aos="fade-up">
+                    <div class="md:flex gap-8">
+                        <div class="md:w-1/2 md:text-right md:pr-8">
+                            <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-2">Senior Software Engineer</h3>
+                            <p class="text-primary font-semibold mb-2">EPAM Systems</p>
+                            <p class="text-gray-600 dark:text-gray-400 mb-4">January 2024 - March 2025</p>
+                        </div>
+                        <div class="timeline-dot"></div>
+                        <div class="md:w-1/2 md:pl-8">
+                            <ul class="space-y-2 text-gray-600 dark:text-gray-400">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>Led 4-engineer team to modernize British Airways cargo system on AWS</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>Reduced production incidents by 85% at Wolters Kluwer</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>Won department hackathon with OpenAI-powered tool on Azure</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Item 3 -->
+                <div class="experience-item md:ml-0" data-aos="fade-up">
+                    <div class="md:flex gap-8">
+                        <div class="md:w-1/2 md:text-right md:pr-8">
+                            <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-2">Technical Interviewer & Mentor</h3>
+                            <p class="text-primary font-semibold mb-2">EPAM Systems</p>
+                            <p class="text-gray-600 dark:text-gray-400 mb-4">June 2023 - March 2025</p>
+                        </div>
+                        <div class="timeline-dot"></div>
+                        <div class="md:w-1/2 md:pl-8">
+                            <ul class="space-y-2 text-gray-600 dark:text-gray-400">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>Conducted 40+ technical assessments with 85% hiring success rate</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>Mentored 4 engineers to successful placement (100% success rate)</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Item 4 -->
+                <div class="experience-item md:ml-0" data-aos="fade-up">
+                    <div class="md:flex gap-8">
+                        <div class="md:w-1/2 md:text-right md:pr-8">
+                            <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-2">Software Engineer</h3>
+                            <p class="text-primary font-semibold mb-2">EPAM Systems</p>
+                            <p class="text-gray-600 dark:text-gray-400 mb-4">November 2021 - December 2023</p>
+                        </div>
+                        <div class="timeline-dot"></div>
+                        <div class="md:w-1/2 md:pl-8">
+                            <ul class="space-y-2 text-gray-600 dark:text-gray-400">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>Built enterprise platform for Wolters Kluwer processing 1M+ documents monthly</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>Collaborated across 4 distributed teams (US, Netherlands, India)</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Item 5 -->
+                <div class="experience-item md:ml-0" data-aos="fade-up">
+                    <div class="md:flex gap-8">
+                        <div class="md:w-1/2 md:text-right md:pr-8">
+                            <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-2">Java Developer</h3>
+                            <p class="text-primary font-semibold mb-2">Bank of Georgia</p>
+                            <p class="text-gray-600 dark:text-gray-400 mb-4">February 2019 - November 2021</p>
+                        </div>
+                        <div class="timeline-dot"></div>
+                        <div class="md:w-1/2 md:pl-8">
+                            <ul class="space-y-2 text-gray-600 dark:text-gray-400">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>Built installment platform enabling 50+ merchant integrations</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>Developed payment system for Georgia's largest bank</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50 dark:bg-dark-secondary">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="section-title">Technical Skills</h2>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Programming Languages -->
+                <div class="skill-category">
+                    <h3 class="text-xl font-bold mb-4 text-gray-900 dark:text-white flex items-center">
+                        <i class="fas fa-code text-primary mr-2"></i>
+                        Languages & Core
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag">Java 21</span>
+                        <span class="skill-tag">Java 17</span>
+                        <span class="skill-tag">Java 11</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">JavaScript</span>
+                    </div>
+                </div>
+
+                <!-- Frameworks -->
+                <div class="skill-category">
+                    <h3 class="text-xl font-bold mb-4 text-gray-900 dark:text-white flex items-center">
+                        <i class="fas fa-layer-group text-primary mr-2"></i>
+                        Frameworks
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">Spring Security</span>
+                        <span class="skill-tag">Hibernate</span>
+                        <span class="skill-tag">Jakarta EE</span>
+                    </div>
+                </div>
+
+                <!-- Cloud & DevOps -->
+                <div class="skill-category">
+                    <h3 class="text-xl font-bold mb-4 text-gray-900 dark:text-white flex items-center">
+                        <i class="fas fa-cloud text-primary mr-2"></i>
+                        Cloud & DevOps
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag">AWS</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Kubernetes</span>
+                        <span class="skill-tag">Jenkins</span>
+                        <span class="skill-tag">GitLab CI/CD</span>
+                    </div>
+                </div>
+
+                <!-- Databases -->
+                <div class="skill-category">
+                    <h3 class="text-xl font-bold mb-4 text-gray-900 dark:text-white flex items-center">
+                        <i class="fas fa-database text-primary mr-2"></i>
+                        Databases
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">Oracle DB</span>
+                        <span class="skill-tag">DynamoDB</span>
+                    </div>
+                </div>
+
+                <!-- Architecture -->
+                <div class="skill-category">
+                    <h3 class="text-xl font-bold mb-4 text-gray-900 dark:text-white flex items-center">
+                        <i class="fas fa-project-diagram text-primary mr-2"></i>
+                        Architecture
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag">Microservices</span>
+                        <span class="skill-tag">RESTful API</span>
+                        <span class="skill-tag">BFF Pattern</span>
+                        <span class="skill-tag">System Design</span>
+                    </div>
+                </div>
+
+                <!-- Leadership -->
+                <div class="skill-category">
+                    <h3 class="text-xl font-bold mb-4 text-gray-900 dark:text-white flex items-center">
+                        <i class="fas fa-users text-primary mr-2"></i>
+                        Leadership
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag">Team Leadership</span>
+                        <span class="skill-tag">Mentoring</span>
+                        <span class="skill-tag">Agile/Scrum</span>
+                        <span class="skill-tag">Code Review</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="section-title">Key Achievements & Certifications</h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Achievement Card 1 -->
+                <div class="achievement-card">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                                <i class="fas fa-trophy text-primary text-2xl"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">EPAM Hackathon Winner 2024</h3>
+                            <p class="text-gray-600 dark:text-gray-400">Built OpenAI-powered code documentation tool on Azure, adopted by 3 engineering teams</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievement Card 2 -->
+                <div class="achievement-card">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                                <i class="fas fa-certificate text-primary text-2xl"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">AWS Certified Developer</h3>
+                            <p class="text-gray-600 dark:text-gray-400">In Progress - Expected 2025</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievement Card 3 -->
+                <div class="achievement-card">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                                <i class="fab fa-ethereum text-primary text-2xl"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Blockchain Developer Certified</h3>
+                            <p class="text-gray-600 dark:text-gray-400">BTA Certified Blockchain Developer - Ethereum (July 2022)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievement Card 4 -->
+                <div class="achievement-card">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                                <i class="fas fa-graduation-cap text-primary text-2xl"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">100% Scholarship Recipient</h3>
+                            <p class="text-gray-600 dark:text-gray-400">Ministry of Education and Science of Georgia (2017) for top national exam scores</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Education -->
+            <div class="mt-16">
+                <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-8">Education</h3>
+                <div class="bg-white dark:bg-dark-secondary rounded-xl p-6 border border-gray-200 dark:border-gray-700">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                                <i class="fas fa-university text-primary text-2xl"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Bachelor of Science in Mathematics and Computer Science</h4>
+                            <p class="text-primary font-semibold mb-2">Free University of Tbilisi</p>
+                            <p class="text-gray-600 dark:text-gray-400 mb-3">2017 - 2022</p>
+                            <p class="text-gray-600 dark:text-gray-400">
+                                Curriculum based on courses from Stanford University, MIT, and UC Berkeley covering algorithms,
+                                data structures, distributed systems, AI/ML, and software engineering principles.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50 dark:bg-dark-secondary">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="section-title">Let's Work Together</h2>
+            <p class="text-lg text-gray-600 dark:text-gray-400 mb-12 max-w-2xl mx-auto">
+                I'm currently open to Senior Java Engineer, Backend Engineering Lead, and Engineering Manager opportunities.
+                Let's connect and discuss how I can contribute to your team.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <!-- Email -->
+                <div class="contact-card">
+                    <i class="fas fa-envelope text-4xl text-primary mb-4"></i>
+                    <h3 class="text-lg font-semibold mb-2">Email</h3>
+                    <a href="mailto:dgoginashvili1121@gmail.com" class="text-gray-600 dark:text-gray-400 hover:text-primary">
+                        dgoginashvili1121@gmail.com
+                    </a>
+                </div>
+
+                <!-- Phone -->
+                <div class="contact-card">
+                    <i class="fas fa-phone text-4xl text-primary mb-4"></i>
+                    <h3 class="text-lg font-semibold mb-2">Phone</h3>
+                    <a href="tel:+995598322837" class="text-gray-600 dark:text-gray-400 hover:text-primary">
+                        +995 598 32 28 37
+                    </a>
+                </div>
+
+                <!-- Location -->
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt text-4xl text-primary mb-4"></i>
+                    <h3 class="text-lg font-semibold mb-2">Location</h3>
+                    <p class="text-gray-600 dark:text-gray-400">Tbilisi, Georgia</p>
+                </div>
+            </div>
+
+            <div class="flex gap-6 justify-center">
+                <a href="https://www.linkedin.com/in/davit-goginashvili-033248159/" target="_blank" class="social-icon-large" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="http://github.com/ZeK1ng" target="_blank" class="social-icon-large" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="mailto:dgoginashvili1121@gmail.com" class="social-icon-large" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-4 sm:px-6 lg:px-8 border-t border-gray-200 dark:border-gray-800">
+        <div class="max-w-6xl mx-auto text-center text-gray-600 dark:text-gray-400">
+            <p>&copy; 2025 Davit Goginashvili. All rights reserved.</p>
+            <p class="mt-2 text-sm">Built with HTML & Tailwind CSS</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-primary text-white p-3 rounded-full shadow-lg opacity-0 pointer-events-none transition-all duration-300 hover:bg-blue-700">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
